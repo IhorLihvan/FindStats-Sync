@@ -1,0 +1,9 @@
+[package]
+name = "unix_tools"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+walkdir = "2"
+chrono = "0.4"
+eframe = "0.37.0"
