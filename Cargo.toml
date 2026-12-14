@@ -4,6 +4,8 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
-walkdir = "2"
-chrono = "0.4"
-eframe = "0.37.0"
+chrono = "0.4.45"
+eframe = "0.38.0"
+sqlx = { version = "0.9.1", default-features = false, features = ["runtime-tokio", "sqlite"] }
+tokio = { version = "1.54.1", features = ["rt-multi-thread"] }
+walkdir = "2.5.1"
